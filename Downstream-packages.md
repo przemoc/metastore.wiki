@@ -6,6 +6,8 @@ Distributions
 |ALT Linux|Sisyphus|http://www.sisyphus.ru/en/srpm/Sisyphus/metastore|Евгений Терешков <<evg@altlinux.org>>  |
 |Arch Linux|AUR   |https://aur.archlinux.org/packages/metastore-git/|Sebastian Reuße <<seb@wirrsal.net>>     |
 |Debian    |main  |https://tracker.debian.org/pkg/metastore       |Romain Francoise <<rfrancoise@debian.org>>|
+|Gentoo|funroll-loops|http://cgit.funroll-loops.de/portage-overlay/|Daniel Bahrdt <<portage-overlay@funroll-loops.de>>|
+|Gentoo   |sunrise|https://cgit.gentoo.org/proj/sunrise-reviewed.git/|Thomas Sachau <<tommy@gentoo.org>>     |
 |Mageia|core-release|http://mageia.madb.org/package/show/name/metastore/application/0|-                      |
 |Ubuntu  |universe|https://launchpad.net/ubuntu/+source/metastore   |-                                       |
 
